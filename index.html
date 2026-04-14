@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Bites - Fine Dining Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Elegant Bites</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reservations">Reservations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Elegant Bites</h1>
+            <p>Experience culinary excellence in an elegant atmosphere</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn primary">View Menu</a>
+                <a href="#reservations" class="btn secondary">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="starters">Starters</button>
+                <button class="filter-btn" data-filter="main">Main Course</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+            <div class="menu-grid">
+                <!-- Starters -->
+                <div class="menu-item" data-category="starters">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=300&h=200&fit=crop" alt="Caesar Salad">
+                    <div class="menu-item-content">
+                        <h3>Caesar Salad</h3>
+                        <p>Fresh romaine lettuce with parmesan cheese, croutons, and our signature dressing</p>
+                        <span class="price">$12.99</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="starters">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&h=200&fit=crop" alt="Shrimp Cocktail">
+                    <div class="menu-item-content">
+                        <h3>Shrimp Cocktail</h3>
+                        <p>Jumbo shrimp served with cocktail sauce and lemon wedges</p>
+                        <span class="price">$16.99</span>
+                    </div>
+                </div>
+                <!-- Main Course -->
+                <div class="menu-item" data-category="main">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&h=200&fit=crop" alt="Grilled Salmon">
+                    <div class="menu-item-content">
+                        <h3>Grilled Salmon</h3>
+                        <p>Atlantic salmon grilled to perfection with herbs and served with seasonal vegetables</p>
+                        <span class="price">$28.99</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="main">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&h=200&fit=crop" alt="Ribeye Steak">
+                    <div class="menu-item-content">
+                        <h3>Ribeye Steak</h3>
+                        <p>Prime ribeye steak cooked to your liking with garlic mashed potatoes</p>
+                        <span class="price">$34.99</span>
+                    </div>
+                </div>
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=300&h=200&fit=crop" alt="Tiramisu">
+                    <div class="menu-item-content">
+                        <h3>Tiramisu</h3>
+                        <p>Classic Italian dessert with coffee-soaked ladyfingers and mascarpone cream</p>
+                        <span class="price">$8.99</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&h=200&fit=crop" alt="Chocolate Cake">
+                    <div class="menu-item-content">
+                        <h3>Chocolate Cake</h3>
+                        <p>Rich chocolate cake with ganache frosting and fresh berries</p>
+                        <span class="price">$7.99</span>
+                    </div>
+                </div>
+                <!-- Drinks -->
+                <div class="menu-item" data-category="drinks">
+                    <img src="https://images.unsplash.com/photo-1609954227203-a3e8dd5f0c1f?w=300&h=200&fit=crop" alt="Wine Selection">
+                    <div class="menu-item-content">
+                        <h3>Wine Selection</h3>
+                        <p>Curated selection of fine wines from around the world</p>
+                        <span class="price">$8.99 - $45.99</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="drinks">
+                    <img src="https://images.unsplash.com/photo-1608188452913-78d1b338f5e6?w=300&h=200&fit=crop" alt="Craft Cocktails">
+                    <div class="menu-item-content">
+                        <h3>Craft Cocktails</h3>
+                        <p>Handcrafted cocktails made with premium spirits and fresh ingredients</p>
+                        <span class="price">$12.99 - $18.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Elegant Bites</h2>
+                    <p>Founded in 2010, Elegant Bites has been serving exceptional cuisine in the heart of the city. Our passion for culinary excellence and commitment to using only the finest ingredients has made us a beloved destination for food enthusiasts.</p>
+                    <p>Our head chef, Maria Rodriguez, brings over 20 years of experience from Michelin-starred restaurants around the world. Her innovative approach to traditional dishes creates unforgettable dining experiences.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>13+</h3>
+                        <p>Years of Excellence</p>
+                    </div>
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Dishes Served Daily</p>
+                    </div>
+                    <div class="stat">
+                        <h3>50,000+</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section id="reservations" class="reservations">
+        <div class="container">
+            <h2>Make a Reservation</h2>
+            <form id="reservation-form" class="reservation-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Time</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <select id="guests" name="guests" required>
+                        <option value="">Select guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6+ Guests</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <button type="submit" class="btn primary">Book Table</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>Address</h3>
+                        <p>123 Culinary Street<br>Food District, NY 10001</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Phone</h3>
+                        <p>(555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <p>info@elegantbites.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Opening Hours</h3>
+                        <p>Mon-Thu: 5:00 PM - 10:00 PM<br>Fri-Sat: 5:00 PM - 11:00 PM<br>Sun: 4:00 PM - 9:00 PM</p>
+                    </div>
+                </div>
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2412648713906!2d-73.98785368459375!3d40.75889597932781!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1634567890123!5m2!1sen!2sus" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Elegant Bites</h3>
+                    <p>Experience culinary excellence in an elegant atmosphere.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#reservations">Reservations</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>123 Culinary Street<br>Food District, NY 10001</p>
+                    <p>(555) 123-4567</p>
+                    <p>info@elegantbites.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elegant Bites. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
